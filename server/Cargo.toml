@@ -1,0 +1,31 @@
+[package]
+name = "ai-service-repository-server"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+ai-service-repository-core = { path = "../core" }
+anyhow.workspace = true
+axum.workspace = true
+bytes.workspace = true
+http-body-util.workspace = true
+hyper.workspace = true
+hyper-util.workspace = true
+reqwest.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tower-http.workspace = true
+url.workspace = true
+uuid.workspace = true
+which = "8.0.4"
+sha2 = "0.11.0"
+hex = "0.4.3"
+regex = "1.12.4"
+rust-embed = "8.2.0"
+mime_guess = "2.0.4"
+open = "5.1.2"

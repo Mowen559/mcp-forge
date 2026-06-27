@@ -1,0 +1,38 @@
+TABLES: [('airepo_services',), ('airepo_service_http_configs',), ('airepo_tools',), ('airepo_tool_http_configs',), ('airepo_invocation_records',), ('airepo_service_mcp_configs',), ('airepo_tool_mcp_configs',), ('airepo_runner_nodes',), ('airepo_runtime_specs',), ('airepo_runtime_instances',), ('airepo_auth_configs',), ('airepo_service_skill_configs',), ('airepo_schemas',), ('airepo_connector_export_snapshots',), ('airepo_service_grpc_configs',)]
+
+TABLE: airepo_services
+('svc-f8341973ca924047932c90886eb419fc', 'default', 'default', 'dev', 'skills', 'frontend-slides', 'frontend-slides', "Create beautiful slides on the web using a coding agent's frontend skills", 'active', '2026-06-25 18:26:19', '2026-06-26 16:27:16', None, '["ai-slides","anthropic","claude","claude-code","claude-skill","generative-ui","html","presentation","slides","vibe-coding","connector:codex"]', None, 'user', 'admin')
+('svc-a16eff3113a645babb27ea008e145e5a', 'default', 'default', 'dev', 'skills', 'guizang-social-card-skill', 'guizang-social-card-skill', '🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对', 'active', '2026-06-26 16:10:00', '2026-06-26 16:34:04', None, '["agent-skill","ai-agent","anthropic","claude-code","claude-skill","codex","editorial-design","html-template","image-generation","playwright","rednote","social-cards","swiss-design","wechat","xiaohongshu","connector:gemini"]', None, 'user', 'admin')
+
+TABLE: airepo_service_http_configs
+
+TABLE: airepo_tools
+('tool-cd4eb25fa1884db789a14e5eff7946ce', 'svc-f8341973ca924047932c90886eb419fc', 'frontend-slides', 'Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.', 'Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.', 'active', '2026-06-25 18:26:36', '2026-06-26 16:10:37', 'skill', None, None, None, '["connector:codex"]')
+('tool-51bd9f78ef0343a992fe45e727ce89fe', 'svc-a16eff3113a645babb27ea008e145e5a', 'guizang-social-card-skill', 'Generate Guizang-style social card image sets and WeChat official account cover pairs from articles, scripts, screenshots, product notes, subtitles, or photos. Use when the user asks for 小红书图文, Rednote/Xiaohongshu images, social cards, carousel images, 3:4 covers, 微信公众号封面, WeChat 21:9 + 1:1 covers, Swiss Style, or magazine-style social images.', 'Generate Guizang-style social card image sets and WeChat official account cover pairs from articles, scripts, screenshots, product notes, subtitles, or photos. Use when the user asks for 小红书图文, Rednote/Xiaohongshu images, social cards, carousel images, 3:4 covers, 微信公众号封面, WeChat 21:9 + 1:1 covers, Swiss Style, or magazine-style social images.', 'active', '2026-06-26 16:30:10', '2026-06-26 16:34:07', 'skill', None, None, None, '["agent-skill","ai-agent","anthropic","claude-code","claude-skill","codex","editorial-design","html-template","image-generation","playwright","rednote","social-cards","swiss-design","wechat","xiaohongshu","connector:gemini"]')
+
+TABLE: airepo_tool_http_configs
+
+TABLE: airepo_invocation_records
+
+TABLE: airepo_service_mcp_configs
+
+TABLE: airepo_tool_mcp_configs
+
+TABLE: airepo_runner_nodes
+('runner-24d65eb55c534ed4be3a7e529b9981be', 'local-runner', 'local', 'localhost', 'http://127.0.0.1:18181', 'online', '["process-lifecycle","managed-local"]', None, None, '2026-06-24 15:08:52', '2026-06-24 15:08:52')
+
+TABLE: airepo_runtime_specs
+
+TABLE: airepo_runtime_instances
+
+TABLE: airepo_auth_configs
+
+TABLE: airepo_service_skill_configs
+('svc-f8341973ca924047932c90886eb419fc', 'git_repo', 'https://github.com/zarazhangrui/frontend-slides.git', 'main', 'frontend-slides', None, '', None, 'D:\\cloud\\deepcloud\\platform\\ai-service-repository/skill/default/frontend-slides', '2026-06-25 18:26:19')
+('svc-a16eff3113a645babb27ea008e145e5a', 'git_repo', 'https://github.com/op7418/guizang-social-card-skill.git', 'main', 'guizang-social-card-skill', None, '', None, 'D:\\cloud\\deepcloud\\platform\\ai-service-repository/skill/default/guizang-social-card-skill', '2026-06-26 16:10:00')
+
+TABLE: airepo_schemas
+
+TABLE: airepo_connector_export_snapshots
+
+TABLE: airepo_service_grpc_configs

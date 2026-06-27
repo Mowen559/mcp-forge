@@ -1,0 +1,14 @@
+/target/
+/server/target/
+/runner/target/
+/console/node_modules/
+/console/.next/
+/console/out/
+*.db
+*.db-journal
+.env
+/test-dir/
+/test-dir-2/
+/mcp/
+/skill/
+/guizang-social-card-skill/

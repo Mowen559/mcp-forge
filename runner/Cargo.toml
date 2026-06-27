@@ -1,0 +1,27 @@
+[package]
+name = "ai-service-repository-runner"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+ai-service-repository-core = { path = "../core" }
+anyhow.workspace = true
+axum.workspace = true
+bytes.workspace = true
+dirs = "6.0.0"
+encoding_rs = "0.8.35"
+flate2 = "1.1.9"
+futures = "0.3.32"
+gix = "0.85.0"
+md5 = "0.8.0"
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tar = "0.4.46"
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+which = "8.0.4"
+zip = "8.6.0"
